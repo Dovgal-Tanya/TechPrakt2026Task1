@@ -63,3 +63,20 @@ li {
   border-radius: 4px;
   border-left: 4px solid #9a2fff;
 }
+
+li {
+  background: #2a2a2a;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  border-left: 4px solid #9a2fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: #777777;
+  border-left-color: #444444;
+  background: #1e1e1e;
+}

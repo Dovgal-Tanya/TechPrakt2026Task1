@@ -10,7 +10,10 @@ addTaskBtn.addEventListener('click', () => {
     const li = document.createElement('li');
     li.textContent = taskText;
 
-    taskList.appendChild(li);
+    li.addEventListener('click', () => {
+        li.classList.toggle('completed');
+    });
 
+    taskList.appendChild(li);
     taskInput.value = '';
 });
